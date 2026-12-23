@@ -1,0 +1,7 @@
+interface:
+  display_name: "academic-humanizer"
+  short_description: "Polish academic writing while preserving the evidence"
+  default_prompt: "Use $academic-humanizer to edit this draft in my voice, preserving the claims, numbers, equations, and citations."
+
+policy:
+  allow_implicit_invocation: false
